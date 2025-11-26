@@ -14,7 +14,7 @@ if test $# -eq 0; then
 fi
 
 # the static website will be deployed from this branch
-git switch padames-pages
+git switch pages
 # copy all html and other resources to the docs folder
 cd docs/ && cp -r ../_site/* .
 
